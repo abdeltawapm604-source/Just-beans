@@ -227,25 +227,7 @@
     <button id="backToTopBtn" title="Go to top">
      <i class="fa-solid fa-arrow-up"></i>
     </button>
-    <script>
-        let mybutton = document.getElementById("backToTopBtn");
 
-        window.onscroll = function() {
-            // لو نزلت 300 بيكسل لتحت الزرار يظهر
-            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
-                mybutton.style.display = "block";
-            } else {
-                mybutton.style.display = "none"; // يختفي لو طلعت فوق
-            }
-        };
-
-        mybutton.addEventListener("click", function() {
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth" 
-            });
-        });
-    </script>
     <script src="main.js"></script>
 </body>
 </html>
